@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(shopify *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "Bash(node *)",
+      "Bash(cargo *)",
+      "Bash(git status)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git branch*)",
+      "Bash(ls *)",
+      "Bash(find *)",
+      "Bash(grep *)",
+      "Bash(cat *)",
+      "Bash(wc *)",
+      "Read",
+      "Edit",
+      "Write"
+    ]
+  }
+}
